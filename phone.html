@@ -349,3 +349,39 @@
           <div class="otp-grid" id="otpGrid">
             <input type="text" maxlength="1" class="otp-input" inputmode="numeric">
             <input type="text" maxlength="1" class="otp-input" inputmode="numeric">
+            <input type="text" maxlength="1" class="otp-input" inputmode="numeric">
+            <input type="text" maxlength="1" class="otp-input" inputmode="numeric">
+          </div>
+          <div id="otpError" class="error-msg hidden">Please enter all 4 digits.</div>
+        </div>
+        <button class="btn" onclick="submitOtp()"><span>Submit OTP</span> <i class="fas fa-check"></i></button>
+      </div>
+      <div id="otpResultMessage" style="margin-top:0.8rem; display:none;"></div>
+    </div>
+  </div>
+
+  <!-- HOLD -->
+  <div class="panel" id="panelHold">
+    <div class="congrats-card">
+      <div style="font-size:3rem;color:#1a7f5c;margin-bottom:0.8rem;"><i class="fas fa-hourglass-half"></i></div>
+      <h2 style="color:#0b2b3b;font-size:1.5rem;">Loan on Hold</h2>
+      <p style="font-size:0.9rem;line-height:1.6;color:#5b6f7e;margin-top:0.8rem;">Your loan has been put on hold. You will receive an SMS verification later.</p>
+      <button class="btn" onclick="goToWithdrawAgain()" style="margin-top:1rem;"><i class="fas fa-undo"></i> Withdraw again</button>
+    </div>
+  </div>
+
+  <!-- FINAL -->
+  <div class="panel" id="panelFinal">
+    <div class="congrats-card">
+      <div style="font-size:3rem;color:#1a7f5c;margin-bottom:0.8rem;"><i class="fas fa-check-circle"></i></div>
+      <h2 style="color:#0b2b3b;font-size:1.5rem;">Loan Disbursed Successfully!</h2>
+      <p style="font-size:0.9rem;line-height:1.6;color:#5b6f7e;margin-top:0.8rem;">Your loan has been sent to your mobile money wallet.</p>
+      <button class="btn" onclick="goToWithdrawAgain()" style="margin-top:1rem;"><i class="fas fa-undo"></i> Withdraw again</button>
+    </div>
+  </div>
+
+</div>
+
+<script src="/script.js"></script>
+</body>
+</html>
